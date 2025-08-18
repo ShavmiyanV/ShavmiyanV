@@ -1,39 +1,62 @@
 # Hi there, I'm Vijayakumar Shavmiyan 👋  
 
-🚀 **Aspiring Software Engineer | IT Undergraduate | MERN Stack Developer | UI/UX Enthusiast**
+🚀 **Aspiring Software Engineer | IT Undergraduate | Full Stack Developer | UI/UX Enthusiast**
 
 ---
 
 ## 🧑‍💻 About Me
 - 🎓 IT Undergraduate at **University of Moratuwa** (BSc (Hons) in Information Technology).  
-- 💻 Passionate about **Web Development, AI, and Open Source**.  
-- 🏆 Leader of **Team DevDreamers2.0** in coding competitions.  
-- 🔍 Currently exploring **MERN Stack projects**, **Ride Booking Systems**, and **Customer Feedback Apps**.  
-- 🎯 Goal: Pursue a **Master's in AI in the USA** after 2027.  
+- 💻 Passionate about **Web Development, AI, and Open Source**.    
 
 ---
 
 ## ⚡ Tech Stack
 
 ### 🚀 Languages & Frameworks
-- **Frontend**: React.js, Vite, Tailwind CSS, Framer Motion  
-- **Backend**: Node.js, Express.js  
-- **Database**: MongoDB, MySQL  
-- **Languages**: JavaScript, TypeScript, Java, C++, Python  
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vite/vite-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40"/>
+</p>
+
+---
 
 ### 🎨 Tools & Design
-- Figma | Photoshop | Canva | UI/UX Prototyping  
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" width="40" height="40"/>
+  <img src="https://img.icons8.com/color/48/canva.png" width="40" height="40"/>
+  <img src="https://img.icons8.com/fluency/48/design.png" width="40" height="40" title="UI/UX Prototyping"/>
+</p>
+
+---
 
 ### ⚙️ Dev Tools
-- Git & GitHub | VS Code | Postman | OBS Studio  
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40"/>
+  <img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/external-postman-is-the-only-complete-api-development-environment-logo-color-tal-revivo.png" width="40" height="40"/>
+  <img src="https://img.icons8.com/color/48/obs-studio.png" width="40" height="40"/>
+</p>
+
 
 ---
 
 ## 📊 GitHub Stats  
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical" alt="GitHub stats" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical" alt="Top languages" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ShavmiyanV&show_icons=true&theme=radical" alt="GitHub stats" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShavmiyanV&layout=compact&theme=radical" alt="Top languages" height="160"/>
 </p>
 
 ---
@@ -43,15 +66,15 @@
 - 🚗 **Car Rental App** – Availability tracking, booking system, and customer dashboard.  
 - 🎨 **Portfolio Website** – Responsive design with React, Tailwind, Framer Motion.  
 
-🔗 Check more projects in my [Repositories](https://github.com/YOUR_USERNAME?tab=repositories).  
+🔗 Check more projects in my [Repositories](https://github.com/ShavmiyanV?tab=repositories).  
 
 ---
 
 ## 🌍 Let's Connect
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" /></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail" /></a>
-  <a href="https://YOUR-PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=vercel" /></a>
+  <a href="https://www.linkedin.com/in/vijayakumar-shavmiyan-6264b4255?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BdfkhmQQXSyOzpkYXjYbmkw%3D%3D"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" /></a>
+  <a href="mailto:shavmiyan16@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail" /></a>
+  <a href="https://shavmiyanv.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-black?style=for-the-badge&logo=vercel" /></a>
 </p>
 
 ---
